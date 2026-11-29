@@ -18,13 +18,19 @@ My primary goal is to become an advanced Python programmer by building a strong 
 
 | Phase | Focus |
 |---|---|
-| Phase 0 | Environment Setup and Python Basics |
+| Phase 0 | Environment Setup |
 | Phase 1 | Python Fundamentals |
-| Phase 2 | Data Structures and Problem Solving |
+| Phase 2 | Data Structures |
 | Phase 3 | Functions and Modules |
 | Phase 4 | Object-Oriented Programming |
-| Phase 5 | Intermediate and Advanced Python |
-| Phase 6 | Projects and Practical Applications |
+| Phase 5 | Data Structures and Algorithms |
+| Phase 6 | Advanced Python |
+| Phase 7 | Professional Development |
+| Phase 8 | Files, OS, APIs and Databases |
+| Phase 9 | Concurrency and Performance |
+| Phase 10 | Python Ecosystem and Specialization |
+| Phase 11 | Expert-Level Python |
+| Phase 12 | Final Capstone and Evaluation |
 
 ## 📁 Repository Structure
 
